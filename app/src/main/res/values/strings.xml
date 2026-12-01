@@ -1,3 +1,8 @@
 <resources>
-    <string name="app_name">AppAreas</string>
+    <string name="app_name">App para calcular Áreas de figuras geométricas</string>
+    <string name="seleccion">Seleccione una figura:</string>
+    <string name="circulo">Círculo</string>
+    <string name="cuadrado">Cuadrado</string>
+    <string name="rectangulo">Rectángulo</string>
+    <string name="triangulo">Triángulo</string>
 </resources>
