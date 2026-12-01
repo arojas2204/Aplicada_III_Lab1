@@ -1,5 +1,3 @@
-<img width="538" height="376" alt="image" src="https://github.com/user-attachments/assets/8bdf8761-6fb6-4ba2-8041-d3204ea2eb91" /># AppAreas - Calculadora de Áreas Geométricas
-
 ## Información académica
 
 - Universidad: Universidad Nacional de Cajamarca
