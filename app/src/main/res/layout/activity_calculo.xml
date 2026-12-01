@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#F1F5F9">
+
+    <TextView
+        android:id="@+id/txtFigura"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Triángulo"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#1E3A8A"
+        android:gravity="center" />
+
+    <TextView
+        android:id="@+id/txtSimbolo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="△"
+        android:textSize="90sp"
+        android:textColor="#7878FF"
+        android:gravity="center" />
+
+    <TextView
+        android:id="@+id/txtFormula"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Área = (base × altura) / 2"
+        android:textSize="18sp"
+        android:textColor="#475569"
+        android:gravity="center"
+        android:layout_marginBottom="24dp" />
+
+    <EditText
+        android:id="@+id/etValor1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ingrese la base"
+        android:inputType="numberDecimal|numberSigned"
+        android:textColor="#334155"
+        android:textColorHint="#64748B"
+        android:layout_marginBottom="12dp" />
+
+    <EditText
+        android:id="@+id/etValor2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ingrese la altura"
+        android:inputType="numberDecimal|numberSigned"
+        android:textColor="#334155"
+        android:textColorHint="#64748B"
+        android:layout_marginBottom="20dp" />
+
+    <Button
+        android:id="@+id/btnCalcular"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Calcular área"
+        android:textSize="18sp"
+        android:textColor="#172033"
+        android:backgroundTint="#7878FF" />
+
+    <TextView
+        android:id="@+id/txtResultado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Resultado: --"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#1E3A8A"
+        android:gravity="center"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/btnLimpiar"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Limpiar"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#64748B" />
+
+    <Button
+        android:id="@+id/btnVolver"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Volver"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#475569" />
+
+</LinearLayout>
