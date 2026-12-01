@@ -1,3 +1,4 @@
+# AppAreas - Calculadora de Áreas Geométricas
 ## Información académica
 
 - Universidad: Universidad Nacional de Cajamarca
