@@ -6,6 +6,13 @@ import android.view.View;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.TextView;
+import model.FiguraGeometrica;
+import model.Triangulo;
+import model.Cuadrado;
+import model.Rectangulo;
+import model.Circulo;
+
+import java.util.Locale;
 
 import androidx.appcompat.app.AppCompatActivity;
 
@@ -105,6 +112,74 @@ public class CalculoActivity extends AppCompatActivity {
 
                 break;
         }
+
+
+        btnCalcular.setOnClickListener(v -> {
+
+            try {
+
+                double valor1 = Double.parseDouble(
+                        etValor1.getText().toString().replace(",", "."));
+
+                double valor2 = valor1;
+
+                if (etValor2.getVisibility() == View.VISIBLE) {
+
+                    valor2 = Double.parseDouble(
+                            etValor2.getText().toString().replace(",", "."));
+                }
+
+                if (!Double.isFinite(valor1) || !Double.isFinite(valor2)
+                        || valor1 <= 0 || valor2 <= 0) {
+
+                    txtResultado.setText("Ingrese valores positivos");
+                    return;
+                }
+
+                FiguraGeometrica objeto;
+
+                switch (figura) {
+
+                    case "Triangulo":
+                        objeto = new Triangulo(valor1, valor2);
+                        break;
+
+                    case "Cuadrado":
+                        objeto = new Cuadrado(valor1, valor1);
+                        break;
+
+                    case "Rectangulo":
+                        objeto = new Rectangulo(valor1, valor2);
+                        break;
+
+                    case "Circulo":
+                        objeto = new Circulo(valor1, valor1);
+                        break;
+
+                    default:
+                        return;
+                }
+
+                double area = objeto.calcularArea();
+
+                if (!Double.isFinite(area) || area <= 0) {
+                    txtResultado.setText("Resultado fuera de rango");
+                    return;
+                }
+
+                txtResultado.setText(
+                        String.format(Locale.US, "Área: %.2f u²", area)
+                );
+
+            } catch (NumberFormatException e) {
+
+                txtResultado.setText("Ingrese todos los datos correctamente");
+
+            } catch (IllegalArgumentException e) {
+
+                txtResultado.setText(e.getMessage());
+            }
+        });
 
         btnLimpiar.setOnClickListener(v -> {
             etValor1.setText("");
