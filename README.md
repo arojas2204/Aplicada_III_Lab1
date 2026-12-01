@@ -139,6 +139,9 @@ La integración del código se realiza mediante Pull Requests, commits descripti
 
 ## Capturas de pantalla
 
+
+## Capturas de pantalla
+
 ### Menú principal
 
 <img src="screenshots/menu.png" width="250">
